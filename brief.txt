@@ -1,5 +1,5 @@
 REELMAKER: PROJECT BRIEF
-Draft 5, 23 December 2026
+Draft 6, 23 December 2026
 
 
 PROBLEM
@@ -73,8 +73,54 @@ Done for each Reel
 5. Make the video
    From footage:  Remotion and ffmpeg
    Stylized:      Lemo-Opuscar plugin
-   Mix of both:   graphics placed over footage in Remotion
+   Mix of both:   graphics from Remotion or EffectCraft, placed
+                  over footage
+   See TOOLS for when to use each one.
    Result: a finished vertical video (1080 x 1920)
+
+
+TOOLS, BY STEP
+
+"Main" is what we use by default. "Extra" is for when a video needs
+it. ArtCraft is a free, open-source suite of creative apps that
+Claude can control through MCP.
+
+Step 1. Find similar content
+  Main:   Apify MCP, ffmpeg, faster-whisper
+  Extra:  yt-dlp as a backup
+
+Step 2. Train the agent on my style
+  Main:   brand files and Git
+  Extra:  VectorCraft (ArtCraft) for logos and icons
+
+Step 3. Sort my footage
+  Main:   Google Drive connector, PySceneDetect, ffmpeg
+  Extra:  LightCraft (ArtCraft) for sorting and fixing photos
+
+Step 4. Storyboard and voice
+  Main:   ElevenLabs, or a real person's recording
+  Extra:  PhotoCraft (ArtCraft) for editing images
+          SoundCraft (ArtCraft) for cleaning up and mixing sound
+
+Step 5. Make the video (pick one main tool for each video)
+  Remotion:     footage Reels, captions, reusable templates.
+                Fastest to repeat.
+  Lemo-Opuscar: artistic, fully drawn videos. Slower.
+  EffectCraft:  (ArtCraft) motion graphics and effects, including
+                see-through graphics to place over footage.
+  FilmCraft:    (ArtCraft) hand-finishing a video on a timeline.
+  HyperFrames:  similar to Remotion. Try only if Remotion falls
+                short.
+  ffmpeg:       final export and sound levels.
+
+When to connect them
+  Milestone 1:  ElevenLabs, Remotion, Lemo-Opuscar
+  Milestone 2:  Google Drive, PySceneDetect, EffectCraft, FilmCraft
+  Milestone 3:  Apify
+  The rest:     only when a video needs them
+
+The ArtCraft apps are still early versions, so test each one on a
+copy before relying on it.
 
 
 MILESTONES
