@@ -16,7 +16,7 @@ Use a work folder outside the repo (`$WORK`). Everything can be run again: finis
 4. Add one line for each clip to `01-media-vault/notes.tsv`, separated by tabs:
    `file, shot, people, what, mood, best_part, good_for, rating`.
    - Describe only what is visible. Do not name people or guess who they are.
-   - Look at clips over 30 seconds more closely (one frame every few seconds).
+   - Look at clips over 45 seconds more closely (12 frames with times).
    - Rate 1 for clips that are blurred, blocked, sideways or under 2 seconds. Never delete anything.
 5. `python3 scripts/footage/4-speech.py 01-media-vault/clips $WORK` (needs `faster-whisper`).
 6. `python3 scripts/footage/5-build-index.py $WORK 01-media-vault "<source name>"`. It stops if a description is missing.
