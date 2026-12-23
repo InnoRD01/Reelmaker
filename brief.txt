@@ -1,43 +1,48 @@
 REELMAKER: PROJECT BRIEF
-Draft 1, 23 December 2026
+Draft 2, 23 December 2026
 
 
 PROBLEM
 
-We have lots of content sitting unused. How can we turn it into
-Reels and other videos?
+1. Lots of content is sitting unused.
+2. Making a Reel takes too long: about 3 to 4 days on average.
+
+
+GOAL
+
+Go from idea to finished Reel in 1 to 2 hours.
 
 
 SOLUTION
 
 A repeatable process for making videos with Claude Code. It learns
-pacing from similar content, follows our own style, and makes two
+pacing from similar content, follows my own style, and makes two
 main kinds of video:
 
-  A. Reels from our own footage
+  A. Reels from my own footage
   B. Stylized or explainer videos, with graphics made in code
 
 The two can also be mixed, with graphics placed over footage.
 
-This is a process for AJ and friends to use. It is not a product
-or a web app.
+For now, this is a process for AJ to use. It is not a product or a
+web app.
 
 
 STEPS
 
 1. Find similar content
-   Collect Reels from channels like ours. Keep the ones that did
+   Collect Reels from channels like mine. Keep the ones that did
    much better than usual, and study their hooks, cuts and captions.
    Tools:  Apify, yt-dlp, ffmpeg, faster-whisper
    Result: pacing notes
 
-2. Train the agent on our style
-   Put our tone, colours, fonts, logos and best past work in one
+2. Train the agent on my style
+   Put my tone, colours, fonts, logos and best past work in one
    place. Combine them with the pacing notes.
    Tools:  Git, Claude Code
    Result: a brand bible the agent reads every time
 
-3. Sort our footage (skip for stylized videos)
+3. Sort my footage (skip for stylized videos)
    Cut footage into clips, remove the bad ones and tag the rest.
    Tools:  PySceneDetect, ffmpeg
    Result: a searchable list of clips
@@ -62,9 +67,9 @@ MILESTONES
    scraping needed.
    Uses steps 2, 4 and 5.
 
-2. Reels from our own footage
+2. Reels from my own footage
    Pick clips that match the script, cut them to the voice, and add
-   our look and captions.
+   my look and captions.
    Adds step 3.
 
 3. Learning from similar content
@@ -76,5 +81,4 @@ TO CONFIRM
 
 - Dates for each milestone
 - Topic of the first video
-- Which brand files we already have
-- How we will know the project has worked
+- Which brand files I already have
