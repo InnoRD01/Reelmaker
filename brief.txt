@@ -1,5 +1,5 @@
 REELMAKER: PROJECT BRIEF
-Draft 13, 23 December 2026
+Draft 14, 23 December 2026
 
 
 PROBLEM
@@ -32,7 +32,19 @@ For now, this is a process for AJ to use. It is not a product or a
 web app.
 
 
-STEPS
+WHERE WE START
+
+This brief is the whole journey, for every kind of video. We start
+with a small part of it and add the rest only when we need it.
+
+  First version:  one brand, 20 to 30 clips, one footage video
+  Examples:       3 to 5 similar videos, picked by hand
+  Tools:          Claude Code, ffmpeg, ElevenLabs, Remotion
+  Template:       one reusable Remotion template
+  Measure:        time every step, then fix the slowest one
+
+
+STEPS (THE WHOLE JOURNEY)
 
 Done beforehand
 
@@ -87,8 +99,8 @@ Done for each video, starting from my prompt
            notes
 
 3. Make the mood board
-   Combine the prompt, the chosen brand (step 0) and the examples (step 2)
-   into one page that shows how this video will look and feel:
+   Combine the prompt, the chosen brand (step 0) and the examples
+   (step 2) into one page that shows how this video will look and feel:
    colours, type, sample frames, movement, pacing and sound. The
    prompt sets the idea, the brand sets the look, and the examples
    guide pacing only. I approve it before the storyboard.
@@ -218,9 +230,10 @@ Step 6. Review and improve
   FilmCraft (extra)         ArtCraft. Small fixes by hand.
 
 When to connect them
-  Milestone 1:  Google Drive, PySceneDetect, ffmpeg
-  Milestone 2:  Apify, faster-whisper, ElevenLabs, Remotion
-  Milestone 3:  Lemo-Opuscar, EffectCraft
+  Milestone 1:  ffmpeg, plus Google Drive if the clips are there
+  Milestone 2:  ElevenLabs, Remotion
+  Milestone 3:  Lemo-Opuscar, EffectCraft, Apify, PySceneDetect,
+                faster-whisper
   The rest:     only when a video needs them
 
 ArtCraft is already installed on AJ's computer. Nothing has been
@@ -238,8 +251,9 @@ MILESTONES
 2. First footage video
    One prompt goes all the way through: similar content, mood board,
    storyboard, voice, first draft, changes and a finished video from
-   my own footage.
-   Uses steps 2 to 6.
+   my own footage. Similar videos are picked by hand, and every step
+   is timed.
+   Uses steps 2B to 6.
 
 3. Stylized and mixed videos
    One stylized video and one mixed video are finished.
