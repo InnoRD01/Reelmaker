@@ -5,3 +5,6 @@ node_modules/
 01-media-vault/*
 !01-media-vault/.gitkeep
 !01-media-vault/README.md
+# Real brands and their storyboards stay out while the repo is public (they quote the people filmed).
+00-brands/taktse/
+04-storyboards/taktse/
