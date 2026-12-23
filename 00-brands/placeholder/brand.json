@@ -1,0 +1,7 @@
+{
+  "name": "Placeholder",
+  "colors": { "background": "#0C2B36", "surface": "#164350", "text": "#F1F6F3", "accent": "#FFB627", "muted": "#8FB0B5" },
+  "font": "Bricolage Grotesque",
+  "voice": { "provider": "elevenlabs", "id": "JBFqnCBsd6RMkjVDRZzb", "model": "eleven_multilingual_v2" },
+  "tone": "Plain, warm, short sentences."
+}

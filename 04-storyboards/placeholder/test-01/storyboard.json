@@ -1,0 +1,13 @@
+{
+  "brand": "placeholder",
+  "title": "Old footage, new video",
+  "width": 1080, "height": 1920, "fps": 30,
+  "scenes": [
+    { "layout": "pile",     "line": "Somewhere on a hard drive, there's a great video." },
+    { "layout": "lost",     "line": "You just can't find it." },
+    { "layout": "sorted",   "line": "So first, we sort every clip.", "labels": ["Places", "People", "Food", "Details"] },
+    { "layout": "prompt",   "line": "Then you type one idea.", "text": "A calm video about morning tea" },
+    { "layout": "timeline", "line": "The right clips line up, cut to the voice." },
+    { "layout": "end",      "line": "Old footage. New video.", "text": ["Old footage.", "New video."] }
+  ]
+}

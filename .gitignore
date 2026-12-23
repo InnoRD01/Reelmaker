@@ -1,0 +1,4 @@
+node_modules/
+05-renders/*
+!05-renders/.gitkeep
+01-media-vault/clips/
