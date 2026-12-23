@@ -1,5 +1,5 @@
 REELMAKER: PROJECT BRIEF
-Draft 12, 23 December 2026
+Draft 13, 23 December 2026
 
 
 PROBLEM
@@ -17,8 +17,8 @@ are done beforehand. The time starts when I give the prompt.
 SOLUTION
 
 A repeatable process for making videos with Claude Code. It knows
-my brand and my footage first. Then, from a prompt, it finds similar
-content that works well, makes a mood board and storyboard in my
+my brands and my footage first. Then, from a prompt, it finds similar
+content that works well, makes a mood board and storyboard in that
 brand's style, and makes two main kinds of video:
 
   A. Videos from my own footage
@@ -36,20 +36,22 @@ STEPS
 
 Done beforehand
 
-0. Set up my brand
-   Give the agent my brand identity (who we are, values, audience),
-   design language (colours, fonts, logos, layout, motion) and brand
-   language (tone of voice, words we use and avoid), plus my best
-   past work. Every later step follows this. Done once, and updated
-   only when the brand changes.
+0. Set up my brands
+   Each brand gets its own folder, and brands are never mixed. Each
+   folder holds that brand's identity (who it is, values, audience),
+   design language (colours, fonts, logos, layout, motion), brand
+   language (tone of voice, words to use and avoid) and best past
+   work. Done once for each brand, and updated only when the brand
+   changes. A new brand is added by adding a new folder.
    Tools:  Claude Code, Git
-   Result: a brand bible the agent reads every time
+   Result: one brand bible for each brand
 
 1. Sort my footage
    The agent goes through all my footage before I need it. It cuts
    the footage into clips, flags the bad ones and documents every
    file: what is in it, who or what it shows, length, mood, quality,
-   vertical or horizontal, and what it could be used for.
+   vertical or horizontal, what it could be used for, and which
+   brands may use it.
    Footage can come from anywhere: hard drives, Google Drive, phones
    and so on. Originals stay where they are. One shared list records
    where each file lives, and only the clips needed for a video are
@@ -67,6 +69,12 @@ Done beforehand
 
 Done for each video, starting from my prompt
 
+   First question, every time: "Which brand is this for?"
+   If the prompt already names the brand, the agent confirms it and
+   carries on. It never guesses. From here on it reads only that
+   brand's bible, uses only footage that brand may use, and saves
+   everything in that brand's folders.
+
    2B. From my prompt
    I say what video I want. The agent turns that into search
    queries, checks the 2A library first, then collects new examples
@@ -79,7 +87,7 @@ Done for each video, starting from my prompt
            notes
 
 3. Make the mood board
-   Combine the prompt, the brand (step 0) and the examples (step 2)
+   Combine the prompt, the chosen brand (step 0) and the examples (step 2)
    into one page that shows how this video will look and feel:
    colours, type, sample frames, movement, pacing and sound. The
    prompt sets the idea, the brand sets the look, and the examples
@@ -132,8 +140,8 @@ TOOLS AND SKILLS, BY STEP
 ArtCraft is a free, open-source suite of creative apps that Claude
 can control through MCP.
 
-Step 0. Set up my brand
-  /compile-brand-brain      Runs the whole step.
+Step 0. Set up my brands
+  /compile-brand-brain      Runs the whole step, one brand at a time.
     (build)
   Claude Code (main)        Studies past work, describes my brand.
   Git (main)                Keeps every version of the brand files.
@@ -222,8 +230,8 @@ apps are still early versions, so test each one on a copy first.
 
 MILESTONES
 
-1. Brand and one folder ready
-   The brand bible is written. 20 to 30 clips are sorted, and the
+1. First brand and one folder ready
+   One brand's bible is written. 20 to 30 clips are sorted, and the
    document describing them is useful.
    Uses steps 0 and 1.
 
@@ -235,7 +243,8 @@ MILESTONES
 
 3. Stylized and mixed videos
    One stylized video and one mixed video are finished.
-   Uses steps 2 to 6.
+   Uses steps 2 to 6. One of them is for a second brand, to check
+   that brands stay separate.
 
 4. Up to speed
    Any kind of video takes 1 to 2 hours from the prompt, once steps
@@ -246,5 +255,6 @@ TO CONFIRM
 
 - Dates for each milestone
 - Topic of the first video
-- Which brand files I already have
+- List of brands, and which one to set up first
+- Which brand files I already have for each
 - Full list of places where footage is stored, and roughly how much
