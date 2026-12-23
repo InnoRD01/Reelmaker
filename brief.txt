@@ -1,29 +1,30 @@
 REELMAKER: PROJECT BRIEF
-Draft 6, 23 December 2026
+Draft 7, 23 December 2026
 
 
 PROBLEM
 
 1. Lots of content is sitting unused.
-2. Making a Reel takes too long: about 3 to 4 days on average.
+2. Making a video takes too long: about 3 to 4 days on average.
 
 
 GOAL
 
-Go from idea to finished Reel in 1 to 2 hours. Steps 1 to 3 are done
+Go from idea to finished video in 1 to 2 hours. Steps 1 to 3 are done
 beforehand, so only steps 4 and 5 count towards this time.
 
 
 SOLUTION
 
-A repeatable process for making videos with Claude Code. It learns
-pacing from similar content, follows my own style, and makes two
-main kinds of video:
+A repeatable process for making videos with Claude Code. It starts
+from the footage I already have, finds similar content that works
+well, learns my style, and makes two main kinds of video:
 
-  A. Reels from my own footage
+  A. Videos from my own footage
   B. Stylized or explainer videos, with graphics made in code
 
-The two can also be mixed, with graphics placed over footage.
+The two can also be mixed, with graphics placed over footage. Videos can be any shape:
+vertical (Reels), horizontal (YouTube), square and so on.
 
 For now, this is a process for AJ to use. It is not a product or a
 web app.
@@ -33,37 +34,40 @@ STEPS
 
 Done beforehand
 
-1. Find similar content
-   Collect Reels from channels like mine. Keep the ones that did
-   much better than usual, and study their hooks, cuts and captions.
-   Tools:  Apify, yt-dlp, ffmpeg, faster-whisper
-   Result: pacing notes
-
-2. Train the agent on my style
-   Put my tone, colours, fonts, logos and best past work in one
-   place. Combine them with the pacing notes.
-   Tools:  Git, Claude Code
-   Result: a brand bible the agent reads every time
-
-3. Sort my footage (skip for stylized videos)
+1. Sort my footage
    The agent goes through all my footage before I need it. It cuts
    the footage into clips, flags the bad ones and documents every
    file: what is in it, who or what it shows, length, mood, quality,
    vertical or horizontal, and what it could be used for.
    Footage can come from anywhere: hard drives, Google Drive, phones
    and so on. Originals stay where they are. One shared list records
-   where each file lives, and only the clips needed for a Reel are
+   where each file lives, and only the clips needed for a video are
    copied into the project.
    New footage and new places are added the same way.
    Tools:  Claude Code, PySceneDetect, ffmpeg
-   Result: a searchable list of every file and clip
+   Result: one document that lists and describes every file and clip
 
-Done for each Reel
+2. Find similar content
+   Use the document from step 1 to see what subjects and moments I
+   have. Search for content like that, keep the videos that did much
+   better than usual, and study their hooks, cuts and captions.
+   For a video without footage, search by topic instead.
+   Tools:  Apify, yt-dlp, ffmpeg, faster-whisper
+   Result: examples matched to my footage, plus pacing notes
+
+3. Train the agent on my style
+   Teach it my tone of voice, colours, design, fonts, logos and best
+   past work. Combine them with the pacing notes from step 2. The
+   examples guide pacing and structure; the look stays mine.
+   Tools:  Git, Claude Code
+   Result: a brand bible the agent reads every time
+
+Done for each video
 
 4. Write the storyboard and make the voice
-   Write the script, make the voiceover, then plan what is on screen
-   for each line. A person approves this before the video is made.
-   Voice options, chosen for each Reel:
+   Write the script, make the voiceover, choose the video shape,
+   then plan what is on screen for each line. A person approves this before the video is made.
+   Voice options, chosen for each video:
      - ElevenLabs, using our existing subscription
      - A voiceover recorded by a real person
    Tools:  ElevenLabs, or faster-whisper to get word timings from a
@@ -76,7 +80,10 @@ Done for each Reel
    Mix of both:   graphics from Remotion or EffectCraft, placed
                   over footage
    See TOOLS for when to use each one.
-   Result: a finished vertical video (1080 x 1920)
+   Shapes:  vertical 1080 x 1920, horizontal 1920 x 1080, square
+            1080 x 1080, or any other size. Chosen in step 4, before
+            the storyboard is planned.
+   Result: a finished video
 
 
 TOOLS, BY STEP
@@ -85,17 +92,17 @@ TOOLS, BY STEP
 it. ArtCraft is a free, open-source suite of creative apps that
 Claude can control through MCP.
 
-Step 1. Find similar content
+Step 1. Sort my footage
+  Main:   Google Drive connector, PySceneDetect, ffmpeg
+  Extra:  LightCraft (ArtCraft) for sorting and fixing photos
+
+Step 2. Find similar content
   Main:   Apify MCP, ffmpeg, faster-whisper
   Extra:  yt-dlp as a backup
 
-Step 2. Train the agent on my style
+Step 3. Train the agent on my style
   Main:   brand files and Git
   Extra:  VectorCraft (ArtCraft) for logos and icons
-
-Step 3. Sort my footage
-  Main:   Google Drive connector, PySceneDetect, ffmpeg
-  Extra:  LightCraft (ArtCraft) for sorting and fixing photos
 
 Step 4. Storyboard and voice
   Main:   ElevenLabs, or a real person's recording
@@ -103,7 +110,7 @@ Step 4. Storyboard and voice
           SoundCraft (ArtCraft) for cleaning up and mixing sound
 
 Step 5. Make the video (pick one main tool for each video)
-  Remotion:     footage Reels, captions, reusable templates.
+  Remotion:     footage videos, captions, reusable templates.
                 Fastest to repeat.
   Lemo-Opuscar: artistic, fully drawn videos. Slower.
   EffectCraft:  (ArtCraft) motion graphics and effects, including
@@ -126,18 +133,18 @@ copy before relying on it.
 MILESTONES
 
 1. Stylized videos
-   Make a complete explainer Reel from a text prompt. No footage or
+   Make a complete explainer video from a text prompt. No footage or
    scraping needed.
-   Uses steps 2, 4 and 5.
+   Uses steps 3, 4 and 5.
 
-2. Reels from my own footage
+2. Videos from my own footage
    Pick clips that match the script, cut them to the voice, and add
    my look and captions.
-   Adds step 3.
+   Adds step 1.
 
 3. Learning from similar content
    Keep hooks and pacing up to date with what is working well.
-   Adds step 1.
+   Adds step 2.
 
 
 TO CONFIRM
