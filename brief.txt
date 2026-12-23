@@ -1,0 +1,80 @@
+REELMAKER: PROJECT BRIEF
+Draft 1, 23 December 2026
+
+
+PROBLEM
+
+We have lots of content sitting unused. How can we turn it into
+Reels and other videos?
+
+
+SOLUTION
+
+A repeatable process for making videos with Claude Code. It learns
+pacing from similar content, follows our own style, and makes two
+main kinds of video:
+
+  A. Reels from our own footage
+  B. Stylized or explainer videos, with graphics made in code
+
+The two can also be mixed, with graphics placed over footage.
+
+This is a process for AJ and friends to use. It is not a product
+or a web app.
+
+
+STEPS
+
+1. Find similar content
+   Collect Reels from channels like ours. Keep the ones that did
+   much better than usual, and study their hooks, cuts and captions.
+   Tools:  Apify, yt-dlp, ffmpeg, faster-whisper
+   Result: pacing notes
+
+2. Train the agent on our style
+   Put our tone, colours, fonts, logos and best past work in one
+   place. Combine them with the pacing notes.
+   Tools:  Git, Claude Code
+   Result: a brand bible the agent reads every time
+
+3. Sort our footage (skip for stylized videos)
+   Cut footage into clips, remove the bad ones and tag the rest.
+   Tools:  PySceneDetect, ffmpeg
+   Result: a searchable list of clips
+
+4. Write the storyboard and make the voice
+   Write the script, make the voiceover, then plan what is on screen
+   for each line. A person approves this before the video is made.
+   Tools:  ElevenLabs or Kokoro
+   Result: storyboard, voiceover and word timings
+
+5. Make the video
+   From footage:  Remotion and ffmpeg
+   Stylized:      Lemo-Opuscar plugin
+   Mix of both:   graphics placed over footage in Remotion
+   Result: a finished vertical video (1080 x 1920)
+
+
+MILESTONES
+
+1. Stylized videos
+   Make a complete explainer Reel from a text prompt. No footage or
+   scraping needed.
+   Uses steps 2, 4 and 5.
+
+2. Reels from our own footage
+   Pick clips that match the script, cut them to the voice, and add
+   our look and captions.
+   Adds step 3.
+
+3. Learning from similar content
+   Keep hooks and pacing up to date with what is working well.
+   Adds step 1.
+
+
+TO CONFIRM
+
+- Dates for each milestone
+- Topic of the first video
+- Which brand files we already have
+- How we will know the project has worked
