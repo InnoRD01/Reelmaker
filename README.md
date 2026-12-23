@@ -2,6 +2,10 @@
 
 A process for turning footage and ideas into finished videos. See `brief.txt` for the whole journey.
 
+## Sort footage (step 1)
+
+Ask Claude Code to use `/index-footage` with a Drive link. How it works: [`01-media-vault/README.md`](01-media-vault/README.md).
+
 ## Make a video
 
 1. Add a brand: copy `00-brands/placeholder/` and edit `brand.json`.

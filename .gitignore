@@ -1,4 +1,7 @@
 node_modules/
 05-renders/*
 !05-renders/.gitkeep
-01-media-vault/clips/
+# This repo is public. Footage, its list and its Drive links stay out of it.
+01-media-vault/*
+!01-media-vault/.gitkeep
+!01-media-vault/README.md

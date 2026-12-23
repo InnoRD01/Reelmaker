@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Download clips and measure each one: fetch-footage.py <list.json> <clips folder> <work folder>
+"""Download clips and measure each one: 2-fetch.py <list.json> <clips folder> <work folder>
 The list holds id, title, path and bytes for each file. Safe to run again: finished files are skipped."""
 import json, os, re, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor

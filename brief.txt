@@ -1,5 +1,5 @@
 REELMAKER: PROJECT BRIEF
-Draft 14, 23 December 2026
+Draft 15, 23 December 2026
 
 
 PROBLEM
@@ -65,11 +65,24 @@ Done beforehand
    vertical or horizontal, what it could be used for, and which
    brands may use it.
    Footage can come from anywhere: hard drives, Google Drive, phones
-   and so on. Originals stay where they are. One shared list records
-   where each file lives, and only the clips needed for a video are
-   copied into the project.
+   and so on. Originals stay where they are and are never changed.
+
+   How it works:
+     a. List every video in the folder. Copies are counted once.
+     b. Make a temporary copy of each one, because Drive can't look
+        inside a video. Measure it and save six frames.
+     c. Claude looks at the frames and describes each clip.
+     d. Write down any speech, on the same machine.
+     e. Join it all into one list, with a link to each original.
+     f. A person checks the list and fills in who may use each clip.
+   Afterwards the temporary copies can go. For a video, only the
+   chosen clips are copied again.
+
+   Keep the list private: it holds links to the footage and
+   describes the people in it.
    New footage and new places are added the same way.
-   Tools:  Claude Code, PySceneDetect, ffmpeg
+   Tools:  Claude Code, ffmpeg, faster-whisper. PySceneDetect only
+           for long recordings with many shots.
    Result: one document that lists and describes every file and clip
 
 2. Find similar content
@@ -148,6 +161,7 @@ TOOLS AND SKILLS, BY STEP
 (main)   used by default
 (extra)  only when a video needs it
 (build)  a skill we still have to create
+(built)  a skill that is ready to use
 
 ArtCraft is a free, open-source suite of creative apps that Claude
 can control through MCP.
@@ -162,13 +176,13 @@ Step 0. Set up my brands
   VectorCraft (extra)       ArtCraft. Draws logos and icons.
 
 Step 1. Sort my footage
-  /index-footage (build)    Runs the whole step.
+  /index-footage (built)    Runs the whole step.
   Claude Code (main)        Looks at each clip and describes it.
   Google Drive (main)       Finds and downloads footage in Drive.
-  PySceneDetect (main)      Spots where each shot starts and ends.
+  PySceneDetect (extra)     Spots where each shot starts and ends.
   ffmpeg (main)             Cuts clips, makes thumbnails, reads
                             length, size and quality.
-  faster-whisper (extra)    Writes down speech in a clip.
+  faster-whisper (main)     Writes down speech in a clip.
   LightCraft (extra)        ArtCraft. Sorts and fixes photos.
   SQLite (extra)            Keeps a very large clip list fast.
 
@@ -230,15 +244,18 @@ Step 6. Review and improve
   FilmCraft (extra)         ArtCraft. Small fixes by hand.
 
 When to connect them
-  Milestone 1:  ffmpeg, plus Google Drive if the clips are there
+  Milestone 1:  ffmpeg, faster-whisper, plus Google Drive if the
+                clips are there
   Milestone 2:  ElevenLabs, Remotion
-  Milestone 3:  Lemo-Opuscar, EffectCraft, Apify, PySceneDetect,
-                faster-whisper
+  Milestone 3:  Lemo-Opuscar, EffectCraft, Apify, PySceneDetect
   The rest:     only when a video needs them
 
-ArtCraft is already installed on AJ's computer. Nothing has been
-connected or tested yet; that comes after the process is agreed. The
-apps are still early versions, so test each one on a copy first.
+Tested so far: ffmpeg, ElevenLabs, Remotion, faster-whisper and
+reading a shared Google Drive folder.
+
+ArtCraft is already installed on AJ's computer, but not connected or
+tested yet. The apps are still early versions, so test each one on a
+copy first.
 
 
 MILESTONES
