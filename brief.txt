@@ -1,5 +1,5 @@
 REELMAKER: PROJECT BRIEF
-Draft 11, 23 December 2026
+Draft 12, 23 December 2026
 
 
 PROBLEM
@@ -98,7 +98,7 @@ Done for each video, starting from my prompt
            recording
    Result: storyboard, voiceover and word timings
 
-5. Make the video
+5. Make the first draft
    From footage:  Remotion and ffmpeg
    Stylized:      Lemo-Opuscar plugin
    Mix of both:   graphics from Remotion or EffectCraft, placed
@@ -107,7 +107,20 @@ Done for each video, starting from my prompt
    Shapes:  vertical 1080 x 1920, horizontal 1920 x 1080, square
             1080 x 1080, or any other size. Chosen in step 4, before
             the storyboard is planned.
-   Result: a finished video
+   Result: a first draft of the video
+
+6. Review and improve (repeat until it is right)
+   a. The agent checks its own draft first: spelling, captions,
+      timing, sound levels, brand rules, and text that is cut off or
+      hidden.
+   b. I watch it and say what to change, in plain words.
+   c. The agent changes only those parts, saves a new version and
+      lists what changed. Then back to (a).
+   If the idea or look is wrong, go back to step 3 or 4 instead of
+   patching the video. When I approve it, export the final file and
+   save what we learned, so the next first draft is better.
+   Tools:  Claude Code, ffmpeg, and the video maker from step 5
+   Result: the approved, finished video
 
 
 TOOLS AND SKILLS, BY STEP
@@ -169,7 +182,7 @@ Step 4. Storyboard and voice
   PhotoCraft (extra)        ArtCraft. Edits images.
   Replicate or Fal (extra)  Creates new images with AI.
 
-Step 5. Make the video (pick one main video maker)
+Step 5. Make the first draft (pick one main video maker)
   /build-reel (build)       Runs the whole step.
   Remotion (main)           Footage videos, captions, templates.
                             Fastest to repeat.
@@ -182,7 +195,19 @@ Step 5. Make the video (pick one main video maker)
   FilmCraft (extra)         ArtCraft. Timeline editing by hand.
   AniCraft (extra)          ArtCraft. 2D animation.
   HyperFrames (extra)       Similar to Remotion. A fallback.
-  ffmpeg (main)             Final export and sound levels.
+  ffmpeg (main)             Joins sound and picture.
+
+Step 6. Review and improve
+  /review-video (build)     Runs the checks, makes the changes and
+                            keeps the versions.
+  Claude Code (main)        Looks at frames from the draft, finds
+                            mistakes and fixes them.
+  Remotion Studio (main)    Previews changes before a full render.
+  ffmpeg (main)             Pulls frames, checks sound levels and
+                            exports the final file.
+  faster-whisper (extra)    Checks captions match what is said.
+  Git (main)                Keeps every version of the project.
+  FilmCraft (extra)         ArtCraft. Small fixes by hand.
 
 When to connect them
   Milestone 1:  Google Drive, PySceneDetect, ffmpeg
@@ -204,12 +229,13 @@ MILESTONES
 
 2. First footage video
    One prompt goes all the way through: similar content, mood board,
-   storyboard, voice and a finished video from my own footage.
-   Uses steps 2 to 5.
+   storyboard, voice, first draft, changes and a finished video from
+   my own footage.
+   Uses steps 2 to 6.
 
 3. Stylized and mixed videos
    One stylized video and one mixed video are finished.
-   Uses steps 2 to 5.
+   Uses steps 2 to 6.
 
 4. Up to speed
    Any kind of video takes 1 to 2 hours from the prompt, once steps
