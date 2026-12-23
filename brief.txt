@@ -1,5 +1,5 @@
 REELMAKER: PROJECT BRIEF
-Draft 7, 23 December 2026
+Draft 8, 23 December 2026
 
 
 PROBLEM
@@ -23,8 +23,9 @@ well, learns my style, and makes two main kinds of video:
   A. Videos from my own footage
   B. Stylized or explainer videos, with graphics made in code
 
-The two can also be mixed, with graphics placed over footage. Videos can be any shape:
-vertical (Reels), horizontal (YouTube), square and so on.
+The two can also be mixed, with graphics placed over footage.
+Videos can be any shape: vertical (Reels), horizontal (YouTube),
+square and so on.
 
 For now, this is a process for AJ to use. It is not a product or a
 web app.
@@ -66,7 +67,8 @@ Done for each video
 
 4. Write the storyboard and make the voice
    Write the script, make the voiceover, choose the video shape,
-   then plan what is on screen for each line. A person approves this before the video is made.
+   then plan what is on screen for each line. A
+   person approves this before the video is made.
    Voice options, chosen for each video:
      - ElevenLabs, using our existing subscription
      - A voiceover recorded by a real person
@@ -121,30 +123,34 @@ Step 5. Make the video (pick one main tool for each video)
   ffmpeg:       final export and sound levels.
 
 When to connect them
-  Milestone 1:  ElevenLabs, Remotion, Lemo-Opuscar
-  Milestone 2:  Google Drive, PySceneDetect, EffectCraft, FilmCraft
-  Milestone 3:  Apify
+  Milestone 1:  Google Drive, PySceneDetect, ffmpeg
+  Milestone 2:  Apify, faster-whisper, ElevenLabs, Remotion
+  Milestone 3:  Lemo-Opuscar, EffectCraft
   The rest:     only when a video needs them
 
-The ArtCraft apps are still early versions, so test each one on a
-copy before relying on it.
+ArtCraft is already installed on AJ's computer. Nothing has been
+connected or tested yet; that comes after the process is agreed. The
+apps are still early versions, so test each one on a copy first.
 
 
 MILESTONES
 
-1. Stylized videos
-   Make a complete explainer video from a text prompt. No footage or
-   scraping needed.
-   Uses steps 3, 4 and 5.
+1. One folder sorted
+   20 to 30 clips are sorted, and the document describing them is
+   ready and useful.
+   Uses step 1.
 
-2. Videos from my own footage
-   Pick clips that match the script, cut them to the voice, and add
-   my look and captions.
-   Adds step 1.
+2. First footage video
+   Similar content is found, my style is set up, and one video from
+   my own footage is finished.
+   Uses steps 1 to 5.
 
-3. Learning from similar content
-   Keep hooks and pacing up to date with what is working well.
-   Adds step 2.
+3. Stylized and mixed videos
+   One stylized video and one mixed video are finished.
+   Uses steps 2 to 5, plus step 1 for the mixed video.
+
+4. Up to speed
+   Any kind of video takes 1 to 2 hours, once steps 1 to 3 are done.
 
 
 TO CONFIRM
