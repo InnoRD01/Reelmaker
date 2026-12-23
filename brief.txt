@@ -1,5 +1,5 @@
 REELMAKER: PROJECT BRIEF
-Draft 2, 23 December 2026
+Draft 3, 23 December 2026
 
 
 PROBLEM
@@ -10,7 +10,8 @@ PROBLEM
 
 GOAL
 
-Go from idea to finished Reel in 1 to 2 hours.
+Go from idea to finished Reel in 1 to 2 hours. Steps 1 to 3 are done
+beforehand, so only steps 4 and 5 count towards this time.
 
 
 SOLUTION
@@ -30,6 +31,8 @@ web app.
 
 STEPS
 
+Done beforehand
+
 1. Find similar content
    Collect Reels from channels like mine. Keep the ones that did
    much better than usual, and study their hooks, cuts and captions.
@@ -43,9 +46,15 @@ STEPS
    Result: a brand bible the agent reads every time
 
 3. Sort my footage (skip for stylized videos)
-   Cut footage into clips, remove the bad ones and tag the rest.
-   Tools:  PySceneDetect, ffmpeg
-   Result: a searchable list of clips
+   The agent goes through all my footage before I need it. It cuts
+   the footage into clips, flags the bad ones and documents every
+   file: what is in it, who or what it shows, length, mood, quality,
+   vertical or horizontal, and what it could be used for.
+   New footage is added the same way.
+   Tools:  Claude Code, PySceneDetect, ffmpeg
+   Result: a searchable list of every file and clip
+
+Done for each Reel
 
 4. Write the storyboard and make the voice
    Write the script, make the voiceover, then plan what is on screen
