@@ -1,5 +1,5 @@
 REELMAKER: PROJECT BRIEF
-Draft 8, 23 December 2026
+Draft 9, 23 December 2026
 
 
 PROBLEM
@@ -88,39 +88,69 @@ Done for each video
    Result: a finished video
 
 
-TOOLS, BY STEP
+TOOLS AND SKILLS, BY STEP
 
-"Main" is what we use by default. "Extra" is for when a video needs
-it. ArtCraft is a free, open-source suite of creative apps that
-Claude can control through MCP.
+(main)   used by default
+(extra)  only when a video needs it
+(build)  a skill we still have to create
+
+ArtCraft is a free, open-source suite of creative apps that Claude
+can control through MCP.
 
 Step 1. Sort my footage
-  Main:   Google Drive connector, PySceneDetect, ffmpeg
-  Extra:  LightCraft (ArtCraft) for sorting and fixing photos
+  /index-footage (build)    Runs the whole step.
+  Claude Code (main)        Looks at each clip and describes it.
+  Google Drive (main)       Finds and downloads footage in Drive.
+  PySceneDetect (main)      Spots where each shot starts and ends.
+  ffmpeg (main)             Cuts clips, makes thumbnails, reads
+                            length, size and quality.
+  faster-whisper (extra)    Writes down speech in a clip.
+  LightCraft (extra)        ArtCraft. Sorts and fixes photos.
+  SQLite (extra)            Keeps a very large clip list fast.
 
 Step 2. Find similar content
-  Main:   Apify MCP, ffmpeg, faster-whisper
-  Extra:  yt-dlp as a backup
+  /analyze-channel (build)  Runs the whole step.
+  Apify (main)              Collects public Reels and view counts.
+  ffmpeg (main)             Pulls frames, helps measure cuts.
+  faster-whisper (main)     Turns speech into text with timings.
+  yt-dlp (extra)            Downloads one video from a link.
+  Brave or Fetch (extra)    Searches the web and reads pages.
+  Meta Business Discovery   Official view counts for professional
+    (extra)                 Instagram accounts.
 
 Step 3. Train the agent on my style
-  Main:   brand files and Git
-  Extra:  VectorCraft (ArtCraft) for logos and icons
+  /compile-brand-brain      Runs the whole step.
+    (build)
+  Claude Code (main)        Studies past work, describes my style.
+  Git (main)                Keeps every version of the style files.
+  Lemo-Opuscar style maker  Helps create my own animation style.
+    (extra)
+  VectorCraft (extra)       ArtCraft. Draws logos and icons.
 
 Step 4. Storyboard and voice
-  Main:   ElevenLabs, or a real person's recording
-  Extra:  PhotoCraft (ArtCraft) for editing images
-          SoundCraft (ArtCraft) for cleaning up and mixing sound
+  /draft-storyboard (build) Runs the whole step.
+  Claude Code (main)        Writes the script and picks clips.
+  ElevenLabs (main)         Turns the script into a voice.
+  A real person (main)      Records the script instead.
+  faster-whisper (extra)    Finds word timings in a recording.
+  SoundCraft (extra)        ArtCraft. Cleans up and mixes sound.
+  PhotoCraft (extra)        ArtCraft. Edits images.
+  Replicate or Fal (extra)  Creates new images with AI.
 
-Step 5. Make the video (pick one main tool for each video)
-  Remotion:     footage videos, captions, reusable templates.
-                Fastest to repeat.
-  Lemo-Opuscar: artistic, fully drawn videos. Slower.
-  EffectCraft:  (ArtCraft) motion graphics and effects, including
-                see-through graphics to place over footage.
-  FilmCraft:    (ArtCraft) hand-finishing a video on a timeline.
-  HyperFrames:  similar to Remotion. Try only if Remotion falls
-                short.
-  ffmpeg:       final export and sound levels.
+Step 5. Make the video (pick one main video maker)
+  /build-reel (build)       Runs the whole step.
+  Remotion (main)           Footage videos, captions, templates.
+                            Fastest to repeat.
+  Remotion Agent Skills     Teach Claude to use Remotion well.
+    (main)
+  Lemo-Opuscar (main)       Draws a whole stylized video in code.
+                            About 30 to 60 minutes each.
+  EffectCraft (main)        ArtCraft. Motion graphics, including
+                            see-through ones for mixed videos.
+  FilmCraft (extra)         ArtCraft. Timeline editing by hand.
+  AniCraft (extra)          ArtCraft. 2D animation.
+  HyperFrames (extra)       Similar to Remotion. A fallback.
+  ffmpeg (main)             Final export and sound levels.
 
 When to connect them
   Milestone 1:  Google Drive, PySceneDetect, ffmpeg
