@@ -1,5 +1,5 @@
 REELMAKER: PROJECT BRIEF
-Draft 4, 23 December 2026
+Draft 5, 23 December 2026
 
 
 PROBLEM
@@ -50,7 +50,11 @@ Done beforehand
    the footage into clips, flags the bad ones and documents every
    file: what is in it, who or what it shows, length, mood, quality,
    vertical or horizontal, and what it could be used for.
-   New footage is added the same way.
+   Footage can come from anywhere: hard drives, Google Drive, phones
+   and so on. Originals stay where they are. One shared list records
+   where each file lives, and only the clips needed for a Reel are
+   copied into the project.
+   New footage and new places are added the same way.
    Tools:  Claude Code, PySceneDetect, ffmpeg
    Result: a searchable list of every file and clip
 
@@ -95,3 +99,4 @@ TO CONFIRM
 - Dates for each milestone
 - Topic of the first video
 - Which brand files I already have
+- Full list of places where footage is stored, and roughly how much
