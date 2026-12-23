@@ -1,5 +1,5 @@
 REELMAKER: PROJECT BRIEF
-Draft 9, 23 December 2026
+Draft 10, 23 December 2026
 
 
 PROBLEM
@@ -10,8 +10,8 @@ PROBLEM
 
 GOAL
 
-Go from idea to finished video in 1 to 2 hours. Steps 1 to 3 are done
-beforehand, so only steps 4 and 5 count towards this time.
+Go from idea to finished video in 1 to 2 hours. Step 1 is done
+beforehand. The time starts when I give the prompt.
 
 
 SOLUTION
@@ -49,21 +49,33 @@ Done beforehand
    Result: one document that lists and describes every file and clip
 
 2. Find similar content
-   Use the document from step 1 to see what subjects and moments I
-   have. Search for content like that, keep the videos that did much
-   better than usual, and study their hooks, cuts and captions.
-   For a video without footage, search by topic instead.
+
+   2A. From my footage (runs once step 1 is ready)
+   Use the footage document to see what subjects and moments I have,
+   and look for similar content. This builds a library of examples
+   and video ideas before I ask for anything.
+
+Done for each video, starting from my prompt
+
+   2B. From my prompt
+   I say what video I want. The agent turns that into search
+   queries, checks the 2A library first, then collects new examples
+   that match the prompt.
+
+   In both parts: keep the videos that did much better than usual,
+   and study their hooks, cuts and captions.
    Tools:  Apify, yt-dlp, ffmpeg, faster-whisper
-   Result: examples matched to my footage, plus pacing notes
+   Result: examples that match my footage and my prompt, plus pacing
+           notes
 
 3. Train the agent on my style
    Teach it my tone of voice, colours, design, fonts, logos and best
    past work. Combine them with the pacing notes from step 2. The
    examples guide pacing and structure; the look stays mine.
+   My basics (colours, fonts, logos) are saved the first time and
+   reused. Only the parts that suit this prompt change.
    Tools:  Git, Claude Code
    Result: a brand bible the agent reads every time
-
-Done for each video
 
 4. Write the storyboard and make the voice
    Write the script, make the voiceover, choose the video shape,
@@ -109,7 +121,8 @@ Step 1. Sort my footage
   SQLite (extra)            Keeps a very large clip list fast.
 
 Step 2. Find similar content
-  /analyze-channel (build)  Runs the whole step.
+  /analyze-channel (build)  Runs 2A from the footage document and
+                            2B from the prompt.
   Apify (main)              Collects public Reels and view counts.
   ffmpeg (main)             Pulls frames, helps measure cuts.
   faster-whisper (main)     Turns speech into text with timings.
@@ -180,7 +193,7 @@ MILESTONES
    Uses steps 2 to 5, plus step 1 for the mixed video.
 
 4. Up to speed
-   Any kind of video takes 1 to 2 hours, once steps 1 to 3 are done.
+   Any kind of video takes 1 to 2 hours, once step 1 is done.
 
 
 TO CONFIRM
