@@ -1,5 +1,5 @@
 REELMAKER: PROJECT BRIEF
-Draft 3, 23 December 2026
+Draft 4, 23 December 2026
 
 
 PROBLEM
@@ -59,7 +59,11 @@ Done for each Reel
 4. Write the storyboard and make the voice
    Write the script, make the voiceover, then plan what is on screen
    for each line. A person approves this before the video is made.
-   Tools:  ElevenLabs or Kokoro
+   Voice options, chosen for each Reel:
+     - ElevenLabs, using our existing subscription
+     - A voiceover recorded by a real person
+   Tools:  ElevenLabs, or faster-whisper to get word timings from a
+           recording
    Result: storyboard, voiceover and word timings
 
 5. Make the video
