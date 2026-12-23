@@ -1,5 +1,5 @@
 REELMAKER: PROJECT BRIEF
-Draft 10, 23 December 2026
+Draft 11, 23 December 2026
 
 
 PROBLEM
@@ -10,15 +10,16 @@ PROBLEM
 
 GOAL
 
-Go from idea to finished video in 1 to 2 hours. Step 1 is done
-beforehand. The time starts when I give the prompt.
+Go from idea to finished video in 1 to 2 hours. Steps 0 and 1
+are done beforehand. The time starts when I give the prompt.
 
 
 SOLUTION
 
-A repeatable process for making videos with Claude Code. It starts
-from the footage I already have, finds similar content that works
-well, learns my style, and makes two main kinds of video:
+A repeatable process for making videos with Claude Code. It knows
+my brand and my footage first. Then, from a prompt, it finds similar
+content that works well, makes a mood board and storyboard in my
+brand's style, and makes two main kinds of video:
 
   A. Videos from my own footage
   B. Stylized or explainer videos, with graphics made in code
@@ -34,6 +35,15 @@ web app.
 STEPS
 
 Done beforehand
+
+0. Set up my brand
+   Give the agent my brand identity (who we are, values, audience),
+   design language (colours, fonts, logos, layout, motion) and brand
+   language (tone of voice, words we use and avoid), plus my best
+   past work. Every later step follows this. Done once, and updated
+   only when the brand changes.
+   Tools:  Claude Code, Git
+   Result: a brand bible the agent reads every time
 
 1. Sort my footage
    The agent goes through all my footage before I need it. It cuts
@@ -68,19 +78,19 @@ Done for each video, starting from my prompt
    Result: examples that match my footage and my prompt, plus pacing
            notes
 
-3. Train the agent on my style
-   Teach it my tone of voice, colours, design, fonts, logos and best
-   past work. Combine them with the pacing notes from step 2. The
-   examples guide pacing and structure; the look stays mine.
-   My basics (colours, fonts, logos) are saved the first time and
-   reused. Only the parts that suit this prompt change.
-   Tools:  Git, Claude Code
-   Result: a brand bible the agent reads every time
+3. Make the mood board
+   Combine the prompt, the brand (step 0) and the examples (step 2)
+   into one page that shows how this video will look and feel:
+   colours, type, sample frames, movement, pacing and sound. The
+   prompt sets the idea, the brand sets the look, and the examples
+   guide pacing only. I approve it before the storyboard.
+   Tools:  Claude Code, ffmpeg
+   Result: an approved mood board
 
 4. Write the storyboard and make the voice
-   Write the script, make the voiceover, choose the video shape,
-   then plan what is on screen for each line. A
-   person approves this before the video is made.
+   Use the prompt and the mood board. Write the script, make the
+   voiceover, choose the video shape, then plan what is on screen for
+   each line. I approve this before the video is made.
    Voice options, chosen for each video:
      - ElevenLabs, using our existing subscription
      - A voiceover recorded by a real person
@@ -109,6 +119,15 @@ TOOLS AND SKILLS, BY STEP
 ArtCraft is a free, open-source suite of creative apps that Claude
 can control through MCP.
 
+Step 0. Set up my brand
+  /compile-brand-brain      Runs the whole step.
+    (build)
+  Claude Code (main)        Studies past work, describes my brand.
+  Git (main)                Keeps every version of the brand files.
+  Lemo-Opuscar style maker  Helps create my own animation style.
+    (extra)
+  VectorCraft (extra)       ArtCraft. Draws logos and icons.
+
 Step 1. Sort my footage
   /index-footage (build)    Runs the whole step.
   Claude Code (main)        Looks at each clip and describes it.
@@ -131,14 +150,14 @@ Step 2. Find similar content
   Meta Business Discovery   Official view counts for professional
     (extra)                 Instagram accounts.
 
-Step 3. Train the agent on my style
-  /compile-brand-brain      Runs the whole step.
-    (build)
-  Claude Code (main)        Studies past work, describes my style.
-  Git (main)                Keeps every version of the style files.
-  Lemo-Opuscar style maker  Helps create my own animation style.
-    (extra)
-  VectorCraft (extra)       ArtCraft. Draws logos and icons.
+Step 3. Make the mood board
+  /make-moodboard (build)   Runs the whole step.
+  Claude Code (main)        Picks the look and lays out the page.
+  ffmpeg (main)             Pulls still frames from my footage.
+  Lemo-Opuscar (extra)      Draws one sample frame of a stylized
+                            video before making all of it.
+  PhotoCraft (extra)        ArtCraft. Edits images for the board.
+  Replicate or Fal (extra)  Creates sample images with AI.
 
 Step 4. Storyboard and voice
   /draft-storyboard (build) Runs the whole step.
@@ -178,22 +197,23 @@ apps are still early versions, so test each one on a copy first.
 
 MILESTONES
 
-1. One folder sorted
-   20 to 30 clips are sorted, and the document describing them is
-   ready and useful.
-   Uses step 1.
+1. Brand and one folder ready
+   The brand bible is written. 20 to 30 clips are sorted, and the
+   document describing them is useful.
+   Uses steps 0 and 1.
 
 2. First footage video
-   Similar content is found, my style is set up, and one video from
-   my own footage is finished.
-   Uses steps 1 to 5.
+   One prompt goes all the way through: similar content, mood board,
+   storyboard, voice and a finished video from my own footage.
+   Uses steps 2 to 5.
 
 3. Stylized and mixed videos
    One stylized video and one mixed video are finished.
-   Uses steps 2 to 5, plus step 1 for the mixed video.
+   Uses steps 2 to 5.
 
 4. Up to speed
-   Any kind of video takes 1 to 2 hours, once step 1 is done.
+   Any kind of video takes 1 to 2 hours from the prompt, once steps
+   0 and 1 are done.
 
 
 TO CONFIRM
