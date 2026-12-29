@@ -10,10 +10,13 @@ The whole process is in `brief.txt`. Follow its steps in order.
    - a first draft of the script
    - keywords for how the video should feel
    - examples of music, with links
+   - the mood board (step 3): sample frames, captions, colours, fonts and movement
 
    Do not make the first draft of the video until the user has clearly approved this. Silence, or an answer about something else, is not approval. If the user asks for changes, make them and show it again.
 
-The mood board (step 3) and the storyboard (step 4) also need the user's approval, as `brief.txt` says.
+3. **Ask for example Reels first. If the user has none, find plenty.** At the start of step 2, ask the user for Reels they like. If they don't have any, find a wide choice for them to pick from, with links and a short note on each. Wait for their picks before writing the idea and script.
+
+The mood board is approved together with the idea and script. The storyboard (step 4) needs its own approval after that.
 
 ## Also
 

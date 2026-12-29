@@ -49,7 +49,10 @@ RULES FOR THE AGENT
 1. Never skip a step unless I say so.
 2. After finding similar content, show me the idea, a first draft of
    the script, keywords for how the video should feel, and examples
-   of music. Only make the first draft of the video after I approve.
+   of music, together with the mood board. Only make the first draft
+   of the video after I approve.
+3. Ask me for Reels I like. If I have none, find plenty for me to
+   pick from.
 
 
 STEPS (THE WHOLE JOURNEY)
@@ -109,8 +112,9 @@ Done for each video, starting from my prompt
    everything in that brand's folders.
 
    2B. From my prompt
-   I say what video I want. The agent turns that into search
-   queries, checks the 2A library first, then collects new examples
+   I say what video I want. The agent asks me for Reels I like. If I
+   have none, it finds plenty for me to pick from. It turns my
+   prompt into search queries, checks the 2A library first, then collects new examples
    that match the prompt.
 
    In both parts: keep the videos that did much better than usual,
@@ -125,16 +129,18 @@ Done for each video, starting from my prompt
      - a first draft of the script
      - keywords for how the video should feel
      - examples of music, with links
-   I approve it or ask for changes. No video is made before this.
+     - the mood board (step 3), on the same page
+   I approve it all together, or ask for changes. No video is made before this.
    Tools:  Claude Code, web search
    Result: an approved idea, script, feeling and music direction
 
 3. Make the mood board
-   Combine the prompt, the approved idea (2C), the chosen brand (step 0) and the examples
-   (step 2) into one page that shows how this video will look and feel:
+   Combine the prompt, the idea (2C), the chosen brand (step 0) and
+   the examples (step 2) into one page that shows how this video will look and feel:
    colours, type, sample frames, movement, pacing and sound. The
    prompt sets the idea, the brand sets the look, and the examples
-   guide pacing only. I approve it before the storyboard.
+   guide pacing only. I approve it together with the idea and script
+   (2C), before the storyboard.
    Tools:  Claude Code, ffmpeg
    Result: an approved mood board
 
