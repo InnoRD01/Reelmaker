@@ -1,5 +1,5 @@
 REELMAKER: PROJECT BRIEF
-Draft 16, 23 December 2026
+Draft 17, 29 December 2026
 
 
 PROBLEM
@@ -42,6 +42,14 @@ with a small part of it and add the rest only when we need it.
   Tools:          Claude Code, ffmpeg, ElevenLabs, Remotion
   Template:       one reusable Remotion template
   Measure:        time every step, then fix the slowest one
+
+
+RULES FOR THE AGENT
+
+1. Never skip a step unless I say so.
+2. After finding similar content, show me the idea, a first draft of
+   the script, keywords for how the video should feel, and examples
+   of music. Only make the first draft of the video after I approve.
 
 
 STEPS (THE WHOLE JOURNEY)
@@ -111,8 +119,18 @@ Done for each video, starting from my prompt
    Result: examples that match my footage and my prompt, plus pacing
            notes
 
+   2C. Idea and script, for my approval
+   Using what it learned, the agent shows me:
+     - the idea
+     - a first draft of the script
+     - keywords for how the video should feel
+     - examples of music, with links
+   I approve it or ask for changes. No video is made before this.
+   Tools:  Claude Code, web search
+   Result: an approved idea, script, feeling and music direction
+
 3. Make the mood board
-   Combine the prompt, the chosen brand (step 0) and the examples
+   Combine the prompt, the approved idea (2C), the chosen brand (step 0) and the examples
    (step 2) into one page that shows how this video will look and feel:
    colours, type, sample frames, movement, pacing and sound. The
    prompt sets the idea, the brand sets the look, and the examples
@@ -121,8 +139,8 @@ Done for each video, starting from my prompt
    Result: an approved mood board
 
 4. Write the storyboard and make the voice
-   Use the prompt and the mood board. Write the script, make the
-   voiceover, choose the video shape, then plan what is on screen for
+   Use the approved script and the mood board. Finish the script,
+   make the voiceover, choose the video shape, then plan what is on screen for
    each line. I approve this before the video is made.
    Voice options, chosen for each video:
      - ElevenLabs, using our existing subscription
